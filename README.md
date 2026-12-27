@@ -21,7 +21,3 @@ When a sighting goes cold, where should a rescue team look next? My prototype us
 [![Keystone — Contain outbound traffic and check recovery copies against recorded hashes.](assets/Keystone.svg)](https://github.com/Protocol-X-01/Keystone)
 
 [![Oath — Review a read-only workspace snapshot offline before opening it with an AI agent.](assets/Oath.svg)](https://github.com/Protocol-X-01/Oath)
-
-## Applied AI
-
-[![StreamCart — Discover products on Twitch.](assets/StreamCart.svg)](https://github.com/Protocol-X-01/StreamCart)
