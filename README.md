@@ -1,6 +1,6 @@
 ![Protocol-X — AI/ML Engineer and DevOps Penetration Tester](assets/dawn.svg)
 
-I’m Protocol-X, a DevSecOps engineer and full-stack AI developer. My projects range from offline classrooms and coding tools to computer vision, security and interactive storytelling.
+I’m Protocol-X, a Cryptologist, DevSecOps engineer, full-stack AI developer and penetration tester. My projects range from offline classrooms and coding tools to military defense, computer vision, defensive security, offensive security and cryptographic key recovery.
 
 I like starting with a concrete problem. How can a learner carry on without an internet connection? How can a developer check an AI-generated patch? Where should a rescue team look when a sighting goes cold?
 
@@ -8,7 +8,7 @@ I like starting with a concrete problem. How can a learner carry on without an i
 
 [![AegisRT — Search and rescue on QNX 8.0. Explore the source code.](assets/AegisRT.svg)](https://github.com/Protocol-X-01/aegisrt)
 
-My search-and-rescue prototype uses the last known position to rank areas of a search grid. In a separate [QNX 8.0 test in QEMU](https://github.com/Protocol-X-01/aegisrt/blob/master/docs/qnx-supervisor-check.txt), the supervisor replaced a stopped test worker without rebooting the system.
+My search-and-rescue software uses the last known position to rank areas of a search grid. In a separate [QNX 8.0 test in QEMU](https://github.com/Protocol-X-01/aegisrt/blob/master/docs/qnx-supervisor-check.txt), the supervisor replaced a stopped test worker without rebooting the system. The other version focuses more on motion tracking and object detection.
 
 [Watch demo (2 min)](https://youtu.be/Wr0Xh5kqMZ8) · [Devpost](https://devpost.com/software/aegisrt-structured-search-and-perception-on-qnx) · [Source code](https://github.com/Protocol-X-01/aegisrt)
 
