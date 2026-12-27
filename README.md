@@ -8,7 +8,7 @@ I like starting with a concrete problem. How can a learner carry on without an i
 
 [![AegisRT — Search and rescue on QNX 8.0. Explore the source code.](assets/AegisRT.svg)](https://github.com/Protocol-X-01/aegisrt)
 
-My search-and-rescue software uses the last known position to rank areas of a search grid. In a separate [QNX 8.0 test in QEMU](https://github.com/Protocol-X-01/aegisrt/blob/master/docs/qnx-supervisor-check.txt), the supervisor replaced a stopped test worker without rebooting the system. The other version focuses more on motion tracking and object detection.
+My search-and-rescue software uses the last known position to rank areas of a search grid. In a separate [QNX 8.0 test in QEMU](https://github.com/Protocol-X-01/aegisrt/blob/master/docs/qnx-supervisor-check.txt), the supervisor replaced a stopped test worker without rebooting the system. The other version focuses more on motion tracking and object detection, yet both were inspired by Quantum Physics and the maximum N number of times you have to iterate around a point to find your target being superior to a cumbrous linear search in time-critical operations.
 
 [Watch demo (2 min)](https://youtu.be/Wr0Xh5kqMZ8) · [Devpost](https://devpost.com/software/aegisrt-structured-search-and-perception-on-qnx) · [Source code](https://github.com/Protocol-X-01/aegisrt)
 
