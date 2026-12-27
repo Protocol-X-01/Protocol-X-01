@@ -1,12 +1,14 @@
 ![Protocol-X — AI/ML Engineer and DevOps Penetration Tester](assets/dawn.svg)
 
-I build software for search and rescue, infrastructure defence and AI agent security. I test what happens when a tracker loses a target, a service stops or an agent encounters an unfamiliar codebase.
+I’m Protocol-X, a DevSecOps engineer and full-stack AI developer. My projects range from offline classrooms and coding tools to computer vision, security and interactive storytelling.
+
+I like starting with a concrete problem. How can a learner carry on without an internet connection? How can a developer check an AI-generated patch? Where should a rescue team look when a sighting goes cold?
 
 ## AegisRT · QNX Global Hackathon
 
 [![AegisRT — Search and rescue on QNX 8.0. Explore the source code.](assets/AegisRT.svg)](https://github.com/Protocol-X-01/aegisrt)
 
-When a sighting goes cold, where should a rescue team look next? My prototype uses the last known position to rank areas of a search grid. In a separate [QNX 8.0 test in QEMU](https://github.com/Protocol-X-01/aegisrt/blob/master/docs/qnx-supervisor-check.txt), the supervisor replaced a stopped test worker without rebooting the system.
+My search-and-rescue prototype uses the last known position to rank areas of a search grid. In a separate [QNX 8.0 test in QEMU](https://github.com/Protocol-X-01/aegisrt/blob/master/docs/qnx-supervisor-check.txt), the supervisor replaced a stopped test worker without rebooting the system.
 
 [Watch demo (2 min)](https://youtu.be/Wr0Xh5kqMZ8) · [Devpost](https://devpost.com/software/aegisrt-structured-search-and-perception-on-qnx) · [Source code](https://github.com/Protocol-X-01/aegisrt)
 
@@ -21,3 +23,10 @@ When a sighting goes cold, where should a rescue team look next? My prototype us
 [![Keystone — Contain outbound traffic and check recovery copies against recorded hashes.](assets/Keystone.svg)](https://github.com/Protocol-X-01/Keystone)
 
 [![Oath — Review a read-only workspace snapshot offline before opening it with an AI agent.](assets/Oath.svg)](https://github.com/Protocol-X-01/Oath)
+
+## More projects
+
+- **[Open Lesson Studio](https://github.com/Protocol-X-01/open-lesson-studio)** lets families take a classroom offline and practise lessons out loud.
+- **[Bifang](https://github.com/Protocol-X-01/Bifang)** gives a coding agent a separate workspace so developers can run tests and review the diff before accepting changes.
+- **[OmniGuard](https://github.com/Protocol-X-01/OmniGuard)** connects a Solidity finding to the relevant source, a Jira task and a follow-up scan.
+- **[PayPal Markets](https://github.com/Protocol-X-01/paypal-agent-marketplace)** is an independent hackathon concept for exploring market prices and planning purchases.
