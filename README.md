@@ -1,6 +1,6 @@
 ![Protocol-X — Full-Stack AI Developer · DevSecOps Penetration Tester](https://raw.githubusercontent.com/Protocol-X-01/Protocol-X-01/e31d94e729f779a579a36adcef785acc4635e691/assets/dawn.svg)
 
-I’m Protocol-X, a Cryptologist, DevSecOps engineer, full-stack AI developer and penetration tester. My projects range from offline classrooms and coding tools to military defense, computer vision, defensive security, offensive security and cryptographic key recovery.
+I’m Protocol-X, a Cryptologist, DevSecOps Engineer, Full-Stack AI Developer and Penetration Tester. My projects range from offline classrooms and coding tools to military defense, computer vision, defensive security, offensive security and cryptographic key recovery.
 
 I like starting with a concrete problem. How can a learner carry on without an internet connection? How can a developer check an AI-generated patch? Where should a rescue team look when a sighting goes cold?
 
