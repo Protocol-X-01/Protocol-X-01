@@ -1,4 +1,4 @@
-![Protocol-X — AI/ML Engineer and DevOps Penetration Tester](assets/dawn.svg)
+![Protocol-X — Full-Stack AI Developer and DevSecOps Penetration Tester](assets/dawn.svg)
 
 I’m Protocol-X, a Cryptologist, DevSecOps engineer, full-stack AI developer and penetration tester. My projects range from offline classrooms and coding tools to military defense, computer vision, defensive security, offensive security and cryptographic key recovery.
 
